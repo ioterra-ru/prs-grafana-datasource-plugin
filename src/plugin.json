@@ -1,0 +1,29 @@
+{
+  "$schema": "https://raw.githubusercontent.com/grafana/grafana/main/docs/sources/developers/plugins/plugin.schema.json",
+  "type": "datasource",
+  "name": "Пересвет",
+  "id": "prs-peresvet-datasource",
+  "metrics": true,
+  "alerting": true,
+  "annotations": true,
+  "backend": true,
+  "executable": "gpx_prs-peresvet-datasource",
+  "category": "tsdb",
+  "info": {
+    "description": "Источник данных платформы Пересвет: история тегов, поиск по иерархии и тревоги.",
+    "author": {
+      "name": "Peresvet"
+    },
+    "keywords": ["peresvet", "scada", "tags", "alarms"],
+    "logos": {
+      "small": "img/logo.svg",
+      "large": "img/logo.svg"
+    },
+    "version": "0.1.0",
+    "updated": "2026-11-20"
+  },
+  "dependencies": {
+    "grafanaDependency": ">=11.5.0",
+    "plugins": []
+  }
+}

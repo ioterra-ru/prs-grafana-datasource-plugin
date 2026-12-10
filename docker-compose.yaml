@@ -1,0 +1,13 @@
+services:
+  grafana:
+    image: grafana/grafana:12.4.0
+    ports:
+      - "3000:3000"
+    environment:
+      GF_PLUGINS_ALLOW_LOADING_UNSIGNED_PLUGINS: prs-peresvet-datasource
+      GF_AUTH_ANONYMOUS_ENABLED: "true"
+      GF_AUTH_ANONYMOUS_ORG_ROLE: Admin
+      GF_USERS_DEFAULT_LANGUAGE: ru-RU
+    volumes:
+      - ./dist:/var/lib/grafana/plugins/prs-peresvet-datasource
+      - ./provisioning/datasources:/etc/grafana/provisioning/datasources
